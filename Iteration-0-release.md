@@ -17,16 +17,34 @@ Three separate classes are implemented to create the GUI
 
 > The ExpensePageForm.java file consists of 4 separate lines requiring text inputs each of which are properties of a purchase the user made. These properties being the name, cost of item, data of purchase and any notes about the purchase. Once the button is clicked, the information is inputted to the system and the user is redirected back to the ExpensePage.java file to see their purchases, in which they could add more purchases or leave them as is. 
 
+## Ledger Items
+Ledger items is a helper class that consists of one file: 
+- LedgerItems.java 
 
-***
+> LedgerItems.java is class that is used in earnings and expenses, it consists of items that earn or lose the user money and is a convenient way for the user to 
+
+## Cards Storage 
+The Card Storage was done in one file: 
+- CardData.java 
 
 ## Earnings
+The earning class consisted of 3 separate files: 
+-
+
 
 
 ## Budget 
 
 
+
 ## Expenses
+The Expenses consists of 2 separate files: 
+- ExpenseInputData.java
+- BillData.java
+
+> ExpenseInputData.java is a file that stores a list of LedgerItems
+
+## Testing
 
 
 ## UML Diagram
