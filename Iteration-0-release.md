@@ -18,4 +18,17 @@ Three separate classes are implemented to create the GUI
 > The ExpensePageForm.java file consists of 4 separate lines requiring text inputs each of which are properties of a purchase the user made. These properties being the name, cost of item, data of purchase and any notes about the purchase. Once the button is clicked, the information is inputted to the system and the user is redirected back to the ExpensePage.java file to see their purchases, in which they could add more purchases or leave them as is. 
 
 
+***
+
+## Earnings
+
+
+## Budget 
+
+
+## Expenses
+
+
+## UML Diagram
+
 
