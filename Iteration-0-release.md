@@ -21,30 +21,58 @@ Three separate classes are implemented to create the GUI
 Ledger items is a helper class that consists of one file: 
 - LedgerItems.java 
 
-> LedgerItems.java is class that is used in earnings and expenses, it consists of items that earn or lose the user money and is a convenient way for the user to 
+> LedgerItems.java is class that is used in earnings and expenses, it consists of items that can be used in a list of expenses or earnings to keep track of whether the user gains or lost money. It lists the date at which the user bought/received the item, the item name, the cost of the item and notes about the item therefore, the main use is for the receipts that the user needs to generate.
 
 ## Cards Storage 
 The Card Storage was done in one file: 
 - CardData.java 
 
+> CardData.java is a class that consists of a creditCard, bankingCard and pointsCard class. This is used to store information about how much money the user has in various cards. It is separated into 3 cards so user can store info about specific types of cards. It is further explained in the UML and CRC cards files but, expenses and earnings can be ported to cards and you can see where you are relevant to your spending limit. 
+
 ## Earnings
-The earning class consisted of 3 separate files: 
--
+The earning class consisted of 4 separate files: 
+- EarningInputData.java
+- Earning.java
+- Investment.java
+- Stock_Fund.java
 
+> EarningInputData.java and Earning.java are both the earnings containing a list of ledger items and a stub database respectively. They essentially function the same as ExpenseInputData.java
 
+> Investment.java, Stock_Fund.java are all investment classes that allow the user to store investment type objects and cash out their investment when they need to (this is not actually affiliated with stock trade/the investments they are simply removing the object when they sell it). 
 
 ## Budget 
-
-
+The budget class consisted of only the budgetData.java file. This file essentially just stores the users budget for now. It will be integrated with a static util class to produce more data.  
 
 ## Expenses
 The Expenses consists of 2 separate files: 
 - ExpenseInputData.java
 - BillData.java
 
-> ExpenseInputData.java is a file that stores a list of LedgerItems
+> ExpenseInputData.java is a file that stores a list of Ledger Items which are all expenses for the user. The extent of its use is adding expenses. It is simply a data structure to hold all the costs. 
+
+> BillData.java is simply our stub database it will be removed for an actual implementation later. 
+
+## Utility Classes
+There are 3 different utility classes we utilize: 
+- DateParser.java
+- Recurrence.java
+- Util.java
+
+> DateParser.java is used to parse user inputted Strings into Dates so that they can get a Date of purchase. It is implemented using regular expressions to identify if it follows a specific format and then it is formatted into a proper date. 
+
+> Recurrence.java is a utility class for recurring purchases and earnings so the user does not have to do continual input. It has the ability to determine if something is a recurring purchase or not and the ability to set times for recurrence ( "weekly", "monthly", "daily", etc.). 
+
+> Util.java has two main uses. Firstly, it calculates a difference in time using units of weeks, months or years and also it the users password such that the app is secure since a lot personal information is being dumped into it. 
+
+## Other packages We Utilize
+- We utilize the localDate and Date package so that dates can be entered for purchases and earnings. 
+- We utilize many swing packages to set up the GUI 
+- Junit 5 for testing
+
 
 ## Testing
+
+> Unit testing was done for all the Utility files as well as a lot of the other files to determine that the file were working as expected. This as well as testing with the GUI to make sure there weren't any errors. 
 
 
 ## UML Diagram
