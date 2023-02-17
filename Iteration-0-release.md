@@ -1,5 +1,5 @@
 # Iteration 0 Release of Wallet Watcher
-
+***
 The iteration 0 release of Wallet Watcher is the first coded version of the Wallet Watcher App. It contains a login and expense page as well as backend that will be used for the entire project. It does not have databases implemented yet therefore stubs are currently used. 
 ***
 
