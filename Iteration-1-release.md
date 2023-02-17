@@ -80,3 +80,9 @@ The UML is in the file below:
 
 [UML.pdf](https://github.com/Weilei424/Wallet-Watcher/files/10763303/UML.pdf)
 
+## CRC Cards
+The CRC cards are stored in this folder in the repo:
+ 
+[CRC Cards](https://github.com/Weilei424/Wallet-Watcher/tree/main/CRC%20cards)
+
+They contain implementation level details of how each class functions and interact with one another
