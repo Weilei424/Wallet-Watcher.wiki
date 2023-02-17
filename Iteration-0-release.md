@@ -8,7 +8,7 @@ The iteration 0 release of Wallet Watcher is the first coded version of the Wall
 
 ***
 
-## Graphical User Interface 
+**## Graphical User Interface **
 
 The graphical user interface for the app uses this Java Swing package. 
 Three separate classes are implemented to create the GUI
@@ -18,5 +18,10 @@ Three separate classes are implemented to create the GUI
 
 
 > The MainUI.java file consists of the login screen that verifies whether the user has a account for the app, if So they are redirected to ExpensePage.java with a button. \n
-The ExpensePage.java file consists of a table that contains all the purchases that the user has inputted, the date of these purchases, the cost and any notes the user has about them. You can click a button to be redirected to ExpensePageForm.java. \n
-The ExpensePageForm.java file consists of 4 separate lines requiring text inputs each of which are properties of a purchase the user made. These properties being the name, cost of item, data of purchase and any notes about the purchase. Once the button is clicked, the information is inputted to the system and the user is redirected back to the ExpensePage.java file to see their purchases, in which they could add more purchases or leave them as is. 
+
+> The ExpensePage.java file consists of a table that contains all the purchases that the user has inputted, the date of these purchases, the cost and any notes the user has about them. You can click a button to be redirected to ExpensePageForm.java. 
+
+> The ExpensePageForm.java file consists of 4 separate lines requiring text inputs each of which are properties of a purchase the user made. These properties being the name, cost of item, data of purchase and any notes about the purchase. Once the button is clicked, the information is inputted to the system and the user is redirected back to the ExpensePage.java file to see their purchases, in which they could add more purchases or leave them as is. 
+
+
+***
