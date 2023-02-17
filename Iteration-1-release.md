@@ -77,5 +77,6 @@ There are 3 different utility classes we utilize:
 
 ## UML Diagram
 The UML is in the file below:
+
 [UML.pdf](https://github.com/Weilei424/Wallet-Watcher/files/10763303/UML.pdf)
 
