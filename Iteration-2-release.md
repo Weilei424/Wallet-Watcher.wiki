@@ -60,24 +60,30 @@ The table of users was single use however, the table of ledgeritems was created 
 
 ### DBUtil static class
 The DBUtil page consisted of a lot of static methods to modify the database: 
-> ### createUser
+### createUser
 > Check if username is unique first. If username is unique, store user's information (password encrypted) in the *users* table. Also creates a new *ledger item* table to store all the ledger items data.
-> ### deleteUser
+### deleteUser
 > Delete user information from *users* table, also delete user's *ledger item table*.
-> ### validateUser
+### validateUser
 > Validation for the input password.
-> ### insert
+### insert
 > Insert a row in an *ledger item* table using prepared statement, allows customized MySQL statement to minimize code duplication.
-> ### delete
+### delete
 > Delete a row from an *ledger item* table.
-> ### query
+### query
 > Query from an *ledger item* table using prepared statement, allows customized MySQL statement to minimize code duplication. Return the result using Java Swing JTable.
-> ### update
+### update
 > Update a row from an *ledger item* table.
-### Unit Testing
 
+### Unit Testing
+Integrated testing was implemented this iteration. //gradle 
 
 ***
+### Tools 
+* JUnit 5 
+* MySQL 
+* Microsoft Azure 
+* Java Swing 
 
 ### UML
 [U_ML2.pdf](https://github.com/Weilei424/Wallet-Watcher/files/10944078/U_ML2.pdf)
