@@ -65,7 +65,7 @@ The DBUtil page consisted of a lot of static methods to modify the database:
 > ### deleteUser
 > Delete user information from *users* table, also delete user's *ledger item table*.
 > ### validateUser
-> Validation of the input password.
+> Validation for the input password.
 > ### insert
 > Insert a row in an *ledger item* table using prepared statement, allows customized MySQL statement to minimize code duplication.
 > ### delete
