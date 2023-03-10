@@ -27,7 +27,7 @@ Additions:
 ***
 ## Persistence Package
 The database consisted of two separate tables in general: 
-table of ledger items: 
+table of ledger items (each user account has its own ledger item table): 
 > ```
 >CREATE TABLE ledger_template(
 >     ref INT NOT NULL AUTO_INCREMENT,
@@ -43,7 +43,7 @@ table of ledger items:
 >     date_start DATE,
 >     PRIMARY KEY(ref)
 >     );
-table of users 
+table of users (storage of user account information):
 > ```
 > CREATE TABLE users(
 >     ref INT AUTO_INCREMENT,
@@ -60,7 +60,20 @@ The table of users was single use however, the table of ledgeritems was created 
 
 ### DBUtil static class
 The DBUtil page consisted of a lot of static methods to modify the database: 
-
+> ### createUser
+> Check if username is unique first. If username is unique, store user's information (password encrypted) in the *users* table. Also creates a new *ledger item* table to store all the ledger items data.
+> ### deleteUser
+> Delete user information from *users* table, also delete user's *ledger item table*.
+> ### validateUser
+> Validation of the input password.
+> ### insert
+> Insert a row in an *ledger item* table using prepared statement, allows customized MySQL statement to minimize code duplication.
+> ### delete
+> Delete a row from an *ledger item* table.
+> ### query
+> Query from an *ledger item* table using prepared statement, allows customized MySQL statement to minimize code duplication. Return the result using Java Swing JTable.
+> ### update
+> Update a row from an *ledger item* table.
 ### Unit Testing
 
 
