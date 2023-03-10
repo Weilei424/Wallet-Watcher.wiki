@@ -76,14 +76,19 @@ The DBUtil page consisted of a lot of static methods to modify the database:
 > Update a row from an *ledger item* table.
 
 ### Unit Testing
-Integrated testing was implemented this iteration. //gradle 
+Automated testing using Gradle and CircleCI.
 
 ***
-### Tools 
+### Tools & APIs
+* Gradle
 * JUnit 5 
 * MySQL 
-* Microsoft Azure 
+* JDBC
+* Microsoft Azure Database for MySQL
 * Java Swing 
+* Java awt
+* [JFreeChart](https://www.jfree.org/jfreechart/)
+* [Flatlaf](https://www.formdev.com/flatlaf/themes/)
 
 ### UML
 [U_ML2.pdf](https://github.com/Weilei424/Wallet-Watcher/files/10944078/U_ML2.pdf)
