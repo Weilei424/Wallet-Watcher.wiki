@@ -28,7 +28,8 @@ Additions:
 ## Persistence Package
 The database consisted of two separate tables in general: 
 table of ledger items: 
-> `CREATE TABLE ledger_template(
+> ```
+>CREATE TABLE ledger_template(
 >     ref INT NOT NULL AUTO_INCREMENT,
 >     username VARCHAR(100),
 >     item VARCHAR(20),
@@ -41,9 +42,10 @@ table of ledger items:
 >     category VARCHAR(20),
 >     date_start DATE,
 >     PRIMARY KEY(ref)
->     );`
+>     );
 table of users 
-> `CREATE TABLE users(
+> ```
+> CREATE TABLE users(
 >     ref INT AUTO_INCREMENT,
 >     username VARCHAR(100),
 >     hashcode VARCHAR(200),
@@ -52,7 +54,7 @@ table of users
 >     lastname VARCHAR(20),
 >     acctype VARCHAR(10),
 >     PRIMARY KEY(ref)
->     );`
+>     );
 
 The table of users was single use however, the table of ledgeritems was created for each user that was made. 
 
